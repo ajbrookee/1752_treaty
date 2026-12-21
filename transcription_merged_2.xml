@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Digital Edition of Peace of Friendship Treaty </title>
+                <editor>
+                    <forename> Andromeda </forename>
+                    <surname> Julian </surname>
+</editor>
+<sponsor> St. Francis Xavier University </sponsor>
+</titleStmt>
+<publicationsStmt>
+    <publisher>StFX Digital Humanities</publisher>
+    <date when="2026">2026</date>
+    <availability status="free">
+        <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</licence>
+</availability>
+</publicationsStmt>
+<sourcesDesc>
+<msDesc>
+    <msIdentifier>
+        <settlement>Halifax</settlement>
+        <repository>Peace and friendship Treaties Nova Scotia Archives </repository>
+        <idno type="shelfmark">RG 1 volume 430 number 2</idno>
+</msIdentifier>
+<msContents>
+    <msItem>
+        <title>Printed Proclamation of the 1752 Treaty</title>
+        <textLang mainLang="en">English</textLang>
+</msItem>
+</msContents>
+</msDesc>
+</sourcesDesc>
+</fileDesc>
+</teiHeader>
+<facsimile>
+    <surface xml:ID="treaty_proclamation1752" ulx="0" uly="0" lrx="774" lry="976"> 
+        <graphic url="1752treatyproclamation.jpeg"/>
+        <zone xml:id="1752treatyproclamation.jpeg" type="english" ulx="88" uly="192" lrx="392" lry="731"/>
+        <zone xml:id="1752treatyproclamation.jpeg" type="french" ulx="393" uly="190" lrx="691" lry="724"/>
+        <zone xml:id="1752treatyproclamation.jpeg" type="english" ulx="190" uly="724" lrx="577" lry="841"/>
+    </surface>
+</facsimile>
+    <text>
+        <body>
+<pb n="1" facs="#treaty_proclamation1752"/> 
+<cb n="1" />
+<div xml:lang="en"> 
+<p n="1">
+<lb n="1"/>By His EXCELLENCY
+<lb n="2"/>Peregrine Thomas Hopson, Efq;
+<lb n="3"/>Captain General and Governour in Chief, in and over
+<lb n="4"/>His Majeſty's Province of Nova-Scotia, or Accadie,
+<lb n="5"/>Vice Admiral of the ſame, and Colonel of one
+<lb n="6"/>of His Majeſty's Regiments of Foot, &amp; c. 
+    </p> 
+    <p n="2">
+<lb n="7"/>A PROCLAMATION
+</p> 
+<p n="3"> 
+<lb n="8"/>WHEREAS the Treaty or Articles of Peace and Friend-
+<lb n="9"/>ship hath been renewed on the 22nd Instant, between this 
+<lb n="10"/>Government and Major Jean Baptiſte Cope, chief Sa-
+<lb n="11"/>chem of the Chibenaccadie Tribe of Mickmack indians,
+<lb n="12"/>inhabiting the Eastern Coaſt of this Province, and the Delegates
+<lb n="13"/>of the ſaid Tribe fully empowered for that Purpoſe
+</p>
+<p n="4">
+<lb n="14"/>AND whereas it is provided by the ſaid Treaty, that all the 
+<lb n="15"/>Tranſactions of the late War ſhould on both Sides be buried in O-
+<lb n="16"/>blivion with the Hatchet, and that the ſaid Indians ſhould have 
+<lb n="17"/> <damage /> <unclear reason="damage"> friendship,</unclear>  and Protection ſhown them from this His
+<lb n="18"/> <damage /> <unclear reason="damage"> Majesties</unclear> <gap reason="damage" extent="8"/> and alſo all the Benefits, Advantages and
+<lb n="19"/>Priviledges in His Majeſty's Courts of Civil Judicature, equal
+<lb n="20"/>with all other of His Majeſty's Subjects.
+</p>
+<p n="5"> 
+<lb n="21"/>I HAVE therefore thought fit, by and with the Ad-
+<lb n="22"/>vice and Conſent of His Majeſty's Council, in his Ma-
+<lb n="23"/>jeſty's Name, to publiſh and make know the ſame to
+<lb n="24"/>all His Majeſty's Subjects, and ſtrictly to charge and 
+<lb n="25"/>command all His Majeſty's Officers, and all others His Subjects
+<lb n="26"/>whatſoever, that they do forbear all Acts of Hoſtility against the 
+<lb n="27"/>aforeſaid Major Jean Baptiste Cope, or his Tribe of Chibenaccadie
+<lb n="28"/>Mickmack Indians, from and after the Day of the Date of theſe
+<lb n="29"/>Preſents, as they ſhall anſwer the Contrary at their Peril 
+</p>
+<div> <p> <lb n="1" /> Done in the Council Chamber at Halifax, tihs Twenty-fourth 
+<lb n="2" /> Day of November, 1752, and in the twenty-ſixth
+<lb n="3" /> year of his Majeſty's Reign. </p>  </div>
+</div>
+<cb n="2" />
+<div xml:lang="fr"> 
+<p n="1">
+<lb n="1"/>De Par Son Excellence
+<lb n="2"/>Peregrine Thomas Hopſon, Ecuyer,
+<lb n="3"/>Captaine Général et Gouverneur en Chef, pour le
+<lb n="4"/>Roy, de la provience de la Nouvelle-Ecoſſe ou Acca-
+<lb n="5"/>die, vice Amiral de la dite Province, et Colonel
+<lb n="6"/>d'un Regiment d'Infanterie, &amp; c. 
+</p>
+<p n="2"> 
+    <lb n="7" />PUBLICATION
+    <lb n="8" />D'AUTANT que la Traite', ou les Articles de la Paix,
+    <lb n="9" />et de l'Amitiè,  ont été renouvellés é 22me du prefent
+    <lb n="10"/>Mois, entre ce gouvernment, et le Major Jean Baptiſ-
+    <lb n="11"/>te Cope, chef Sanchem de la Tribu de Chibenaccadie, des
+    <lb n="12"/> Sauvages Mickmacks, habitans les Cotes de l' Est de cette Pro- 
+    <lb n="13"/>vince, et les Envoyés oú Deputes de la dite Tribu, ayant un 
+    <lb n="14"/> plein pouvoir pour ce Sujet.
+</p>
+<p n="3">
+    <lb n="15"/>ET Comme on est Convenu, par le dit Traité, que tout ce qui
+    <lb n="16"/>ſ'est paſſé de part et d'autre, durant la <unclear reason= "partial damage"> derniere </unclear> Guerre doit étre
+    <lb n="17"/>entierement mis en oubli, que la Hache doit <unclear extent="3"/> enterré ; et 
+    <lb n="18"/> que ce préſent Gouvernment de ſa Majeſté doit aſſurer et demon-
+    <lb n="19"/>trer aux dits Sauvages toute ſorte d'Amitié, de  <unclear reason="water damage"/>
+    <lb n="20"/> <unclear reason="water damage"/> dans, les  Courts Cilvies de
+    <lb n="21"/>Judicature, de tous les bénéfices, Priviliges et Advantages, dont
+    <lb n="22"/>peuvent jouir es autres Sujets de sa Majeſté
+</p>
+<p n="4"> 
+    <lb n="23"/>C'est pourquoi de l'Avis et Conſentement du Conſeil
+    <lb n="24"/>de ſa Majeſté et au Nom de ſa dite Majeſté, je publie
+    <lb n="25"/>et fais ſeavoir ce que deſſus á tous les Sujets de ſa Ma-
+    <lb n="26"/>jeſté, afin que perſonne n'en pretende Cauſe d'Ingo-
+    <lb n="27"/>rance, et de plus, Je charge, et ſa Majeſté et á tous autres ſes
+    <lb n="28"/>Sujets de quelque Qualité et Condition, quíl ſoient, de commet-
+    <lb n="29"/>tre aucun Acte d'Hoſtilité contre le dit Major Jean Baptiſte Cope,
+    <lb n="30"/>ou ceux de ſa Tribu de Chibenaccadie des Sauvages Mickmacks du
+    <lb n="31"/>Jour de la datte de ce preſents, Ceux qui agirent au contraire,
+    <lb n="32"/> en reſponderont á leurs riſque et Peril. 
+</p>
+<div> <p> <lb n="1"/> fait et paſſé dans la Chambre du Conſeil á halifax, le 
+    <lb n="2"/>24me de Novembre 1752, et la 26me Ann'e du reg-
+    <lb n="3"/>ne de ſa Majeſté. </p> </div>
+    </div>
+<cb n="3"/> 
+<div xml:lang="en"/>
+<p n="1"> <lb n="1"/> P.T Hopſon
+    <lb n="2"/>God ſave the KING
+    <lb n="3"/>HALIFAX: Printed by J. Buſhell, Printer to the Government. 1752 
+    </p>
+</body>
+</text>
+</TEI>
